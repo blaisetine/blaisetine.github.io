@@ -11,13 +11,13 @@ Tell us your school or department, your background and interests, and why you ar
 
 Three labs on the [Vortex](https://github.com/vortexgpgpu/vortex) open-source GPU, worth 5, 10, and 10 points:
 
-1. **Introduction to the GPU codebase**
-2. **Ray casting**
-3. **AI-based super sampling**
+1. **Introduction to the GPU codebase and rendering**
+2. **Ray-tracing hardware acceleration**
+3. **Neural image reconstruction (AI-based super sampling)**
 
 - Each lab runs for **two weeks**.
 - You may work alone or with one partner.
-- Released in weeks 1, 4, and 7.
+- Released in weeks 1, 5, and 7.
 
 Through the labs, you learn to:
 

@@ -1,38 +1,38 @@
 # One entry per week of the quarter. `out` lists what is released that week.
 # Dates, slides, and announcements for the current offering are in BruinLearn.
 - week: 1
-  topic: Overview and Verilog Review
+  topic: GPU and Computer Graphics Foundations
   out: [HW1, Lab 1]
 - week: 2
-  topic: GPU Programming and Execution Model
+  topic: Graphics Programming Models and Software Stack
   out: [HW2, Paper 1]
 - week: 3
-  topic: GPU Microarchitecture
+  topic: Geometry Processing and Rasterization Architectures
   out: [HW3]
 - week: 4
-  topic: Foundations of Computer Graphics
-  out: [HW4, Lab 2, Paper 2]
+  topic: Fragment Processing and Graphics Memory Systems
+  out: [HW4, Paper 2]
 - week: 5
-  topic: GPU Graphics Pipeline Deep Dive
-  out: [HW5]
+  topic: Ray Tracing and Spatial Acceleration Structures
+  out: [HW5, Lab 2]
   milestone: Project proposal
 - week: 6
-  topic: Ray Tracing Hardware Acceleration
+  topic: Ray-Tracing Hardware Architectures
   out: [Paper 3]
   exam: Midterm (in class)
 - week: 7
-  topic: Introduction to Neural Rendering
+  topic: Neural Image Reconstruction and Super Sampling
   out: [Lab 3]
   milestone: Paper presentations begin
 - week: 8
-  topic: Neural Rendering Hardware Acceleration
+  topic: Neural Scene Representations and Rendering
   out: [Paper 4]
   milestone: Project checkpoint; paper presentations
 - week: 9
-  topic: "Special Topic: Sparsity and Compression"
+  topic: Neural Rendering Hardware Acceleration
   milestone: Paper presentations
 - week: 10
-  topic: "Special Topic: Systems Integration and Future Trends"
+  topic: Hybrid Graphics–AI Architectures and Future Directions
   out: [Paper 5]
   milestone: Paper presentations
 - week: Finals

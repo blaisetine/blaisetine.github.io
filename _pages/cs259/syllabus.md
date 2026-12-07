@@ -7,16 +7,16 @@ permalink: /teaching/cs259/syllabus/
 
 | Week | Topic |
 | ---- | ----- |
-| 1 | Overview and Verilog Review |
-| 2 | GPU Programming and Execution Model |
-| 3 | GPU Microarchitecture |
-| 4 | Foundations of Computer Graphics |
-| 5 | GPU Graphics Pipeline Deep Dive |
-| 6 | Ray Tracing Hardware Acceleration |
-| 7 | Introduction to Neural Rendering |
-| 8 | Neural Rendering Hardware Acceleration |
-| 9 | Special Topic: Sparsity and Compression |
-| 10 | Special Topic: Systems Integration and Future Trends |
+| 1 | GPU and Computer Graphics Foundations |
+| 2 | Graphics Programming Models and Software Stack |
+| 3 | Geometry Processing and Rasterization Architectures |
+| 4 | Fragment Processing and Graphics Memory Systems |
+| 5 | Ray Tracing and Spatial Acceleration Structures |
+| 6 | Ray-Tracing Hardware Architectures |
+| 7 | Neural Image Reconstruction and Super Sampling |
+| 8 | Neural Scene Representations and Rendering |
+| 9 | Neural Rendering Hardware Acceleration |
+| 10 | Hybrid Graphics–AI Architectures and Future Directions |
 
 See the [Schedule]({{ '/teaching/cs259/schedule/' | relative_url }}) for releases and milestones by week.
 

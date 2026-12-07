@@ -9,4 +9,4 @@ show_year: false
 pageurl: "https://blaisetine.github.io/teaching/cs259/"
 ---
 
-Taught in the spring quarter. The course follows the rendering stack down into GPU hardware: the graphics pipeline (rasterization, texture sampling, and pixel shading), ray-tracing hardware, and neural rendering, including deep-learning super sampling and neural scene representations, and how tensor units, sparsity, and compression make them faster. Students build these ideas on Vortex, a full-stack open-source GPU they can read, modify, and measure end to end.
+Taught in the spring quarter. The course studies how GPUs are specialized and extended for rendering, along three pillars: rasterization architectures, ray-tracing hardware, and neural rendering, including neural image reconstruction, neural scene representations such as NeRF and Gaussian splatting, and how tensor units, sparsity, and compression make them fast. It ends with hybrid architectures that run graphics and neural workloads together. Students build these ideas on Vortex, a full-stack open-source GPU they can read, modify, and measure end to end.

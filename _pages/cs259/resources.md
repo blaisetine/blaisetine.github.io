@@ -25,4 +25,5 @@ permalink: /teaching/cs259/resources/
 
 - Tor M. Aamodt, Wilson Wai Lun Fung, and Timothy G. Rogers, *General-Purpose Graphics Processor Architecture*, Morgan & Claypool.
 - David B. Kirk and Wen-mei W. Hwu, *Programming Massively Parallel Processors: A Hands-on Approach*, Morgan Kaufmann.
+- Tomas Akenine-Möller, Eric Haines, Naty Hoffman, et al., *Real-Time Rendering*, CRC Press.
 - Eric Haines and Tomas Akenine-Möller (editors), *Ray Tracing Gems*, Apress.
