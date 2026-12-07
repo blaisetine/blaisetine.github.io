@@ -43,7 +43,13 @@ The **Open-Source Research in Computer Architecture and Systems (ORCAS)** lab at
 
 ## Join ORCAS
 
-We welcome students who want to build real hardware and software. If you are interested in GPU architecture, compilers, or open-source hardware, email me at [blaisetine@cs.ucla.edu](mailto:blaisetine@cs.ucla.edu) with your CV and a short note about what you would like to work on. Prospective PhD students should also apply to the [UCLA Computer Science PhD program](https://www.cs.ucla.edu/graduate-admissions/).
+We welcome students who want to build real hardware and software. Projects span GPU architecture, compilers, and open-source hardware, and most build on Vortex, so your work runs on a real GPU stack you can modify end to end.
+
+- **Undergraduates** can join for credit through **CS 199** (Directed Research in Computer Science).
+- **Master's students** can carry out their **M.S. capstone project** or **M.S. thesis** (CS 598) in the lab.
+- **Prospective PhD students** should apply to the [UCLA Computer Science PhD program](https://www.cs.ucla.edu/graduate-admissions/) and mention ORCAS in their application.
+
+Taking CS M151B, CS 254A, or CS 259 is a good way to prepare. To get started, email me at [blaisetine@cs.ucla.edu](mailto:blaisetine@cs.ucla.edu) with your CV, the program you plan to enroll in (CS 199, capstone, or thesis), and a short note about what you would like to work on.
 
 ## Lab Publications
 
