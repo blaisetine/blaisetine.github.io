@@ -29,6 +29,7 @@ Research Interests
 News
 ======
 
+* **2026:** Ten-Four, an open-source fused dot-product unit for mixed-precision GPU tensor cores, accepted at FPGA 2027.
 * **2026:** PRISM, ray-tracing acceleration on a RISC-V GPU, accepted at ICCD 2026.
 * **2026:** VESICA, a fused vector extension for RISC-V embedded GPUs, accepted at ICCAD 2026.
 * **2026:** Two new PhD students join ORCAS in Fall 2026.

@@ -30,5 +30,6 @@ We added RISC-V vector ISA support to the GPU and extended the compiler stack to
 
 We broadened Vortex to support tensor-core architectures, structured and unstructured sparsity, and dedicated ray-tracing hardware.
 
+* [Ten-Four: An Open-Source Fused Dot Product Unit for Mixed-Precision GPGPU Tensor Cores](/publications/fpga-27-tenfour/) (FPGA 2027)
 * [PRISM: Accelerating Ray Tracing on RISC-V GPU](/publications/iccd-26-prism/) (ICCD 2026)
 * Sparse tensor cores, 2:4 structured sparsity, microscaling formats, asynchronous barriers and TMA ([OSCAR 2026](/publications/#workshop-papers))
