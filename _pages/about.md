@@ -38,4 +38,4 @@ News
 * **April 2026:** Invited speaker at Caltech's CEBAS Conference.
 * **2025:** SoftCUDA at FCCM 2025, and our analysis of the RISC-V Vector Extension for Vulkan graphics at ISPASS 2025.
 * **2025:** Keynote at the OSSMPIC 2025 workshop, co-located with DATE 2025.
-* **2024:** Founded the annual Vortex / OpenGPU workshop at MICRO, held again in 2025 and 2026.
+* **2024:** Co-founded the annual Vortex / OpenGPU workshop at MICRO, held again in 2025 and 2026.
