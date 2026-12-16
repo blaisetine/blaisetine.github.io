@@ -8,6 +8,11 @@ image: /images/pensees/paletta/einstein-alla-prima.jpg
 
 ## Part 1: An Unusual Painter
 
+<figure class="pensee-float">
+  <img src="/images/pensees/paletta/einstein-alla-prima.jpg" alt="An alla prima portrait of Albert Einstein painted in Paletta, with white hair, a gray mustache, and a blue background of bold brushstrokes.">
+  <figcaption>Albert Einstein, painted by Claude in Paletta.</figcaption>
+</figure>
+
 Can an artificial intelligence learn how to paint?
 
 I'm not talking about asking an AI to generate a picture of a dinosaur riding a bicycle. I'm talking about giving it a blank canvas, some brushes, and a palette of colors, and asking it to create a painting **one brushstroke at a time**.
@@ -36,19 +41,14 @@ Traditional painters also work in layers, but their layers of paint sit directly
 
 Claude had to figure out how to use all these tools: choosing a brush, setting its size, and mixing its colors. Many artists begin with a pencil sketch. Claude began in a similar way, but with a thin brush: a few dark lines on a brown canvas to place the head, the hair, and the shoulders. Then, little by little, it built up the portrait, from big dark shapes to light ones, and finally to the small details. And it painted everything on a single layer, so each new stroke could blend with the paint already on the canvas, much like a traditional painter working into wet paint.
 
-Here are four moments from its painting journey.
+Here are three moments on the way to the finished portrait at the top of this story.
 
 <div class="pensee-pair">
   <img src="/images/pensees/paletta/einstein-stage-1.jpg" alt="Dark brush lines on a brown canvas outlining Einstein's head, wild hair, mustache, and shoulders.">
   <img src="/images/pensees/paletta/einstein-stage-2.jpg" alt="Wide blue strokes of a flat brush fill the background around the outline, with the first dark and warm patches on the face.">
-</div>
-<p class="pensee-pair__caption"><em>1. A quick drawing of the big shapes with a thin brush (left). 2. A flat brush blocks in the background and the dark shapes (right).</em></p>
-
-<div class="pensee-pair">
   <img src="/images/pensees/paletta/einstein-stage-3.jpg" alt="Thick strokes of cream and peach paint add the light shapes of the hair, face, and collar.">
-  <img src="/images/pensees/paletta/einstein-stage-4.jpg" alt="The finished alla prima portrait of Albert Einstein, with white hair, a gray mustache, and a blue background.">
 </div>
-<p class="pensee-pair__caption"><em>3. The light shapes, in thick paint (left). 4. The finished portrait, with the features and the fine strands of hair (right).</em></p>
+<p class="pensee-pair__caption"><em>1. A quick drawing of the big shapes with a thin brush. 2. A flat brush blocks in the background and the dark shapes. 3. The light shapes go on in thick paint.</em></p>
 
 Curious how Claude did it? You can watch the entire painting process here.
 
