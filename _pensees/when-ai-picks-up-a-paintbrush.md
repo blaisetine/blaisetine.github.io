@@ -2,7 +2,7 @@
 title: "When AI Picks Up a Paintbrush"
 subtitle: "Where Art, Code, and Imagination Meet"
 date: 2026-12-15
-description: "An AI agent learns to use Paletta, the painting app I started in 2012, and paints Albert Einstein one brushstroke at a time—a story about painting together, improvising, and why learning still matters."
+description: "An AI agent learns to use a painting app and paints Albert Einstein one brushstroke at a time—a story about painting together, improvising, and why learning still matters."
 image: /images/pensees/paletta/einstein-alla-prima.jpg
 ---
 
