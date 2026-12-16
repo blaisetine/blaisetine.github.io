@@ -91,12 +91,6 @@ Of course, having an idea is one thing. Turning it into a computer program is an
 
 I developed different brushes, experimented with ways of mixing colors, and even added a feature that records the entire painting process, so that someone else can watch how a painting was made. That is the feature that recorded Claude's Einstein painting.
 
-But one important part of my original idea remained unfinished: the ability for people to paint together over the internet.
-
-In December 2026, fourteen years after I started Paletta, I finally finished that feature.
-
-And now, not only can people paint together in Paletta, but an artificial intelligence can also pick up its brushes and make a painting.
-
 Now, you might be wondering why I care so much about how colors mix on a canvas.
 
 Well, that brings us to one of my favorite ways of painting.
@@ -141,7 +135,7 @@ Some people may prefer to explore without AI, while others may find it helpful w
 
 After all, the shortest path to a destination is not always the most rewarding one. Sometimes the greatest discoveries happen along the way.
 
-When I started Paletta in 2012, I never imagined that an artificial intelligence would one day use it to paint Albert Einstein. And yet, here we are!
+When I started Paletta in 2012, I never imagined that, fourteen years later, an artificial intelligence would use it to paint Albert Einstein. And yet, here we are!
 
 ![An illustration of five smiling children gathered around a laptop showing Paletta, surrounded by paint jars, brushes, an easel, musical notes, and lines of code.](/images/pensees/paletta/creative-studio.jpg)
 *Painting, music, and code: there is so much to explore.*
@@ -154,4 +148,4 @@ And perhaps, fourteen years from now, someone will surprise you with what they d
 
 ### Try Paletta
 
-You can paint with [Paletta](https://blaisetine.github.io/paletta/) in your web browser.
+You can paint with [Paletta](https://blaisetine.github.io/paletta/) in your web browser, on your own or together with someone far away.
