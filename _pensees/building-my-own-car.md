@@ -2,7 +2,7 @@
 title: "Building My Own Car"
 subtitle: "A childhood story about turning scraps into a car"
 date: 2026-10-18
-description: "How a group of young builders in Cameroon inspired me to make a car from discarded materials—and to discover the joy of engineering."
+description: "How a group of young builders inspired me to make a car from discarded materials—and to discover the joy of engineering."
 image: /images/pensees/wire-car/car-club.jpg
 ---
 
